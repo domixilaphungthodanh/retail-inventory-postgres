@@ -2,7 +2,7 @@
 
 Dự báo tổng doanh số 14 ngày, sau đó dùng SQL để tính số lượng cần đặt thêm cho mỗi sản phẩm. Mỗi đề xuất có thể truy lại mô hình, ngày dự báo, dữ liệu đầu vào, tồn hiện có và hàng đang về.
 
-[Đọc báo cáo HTML](reports/inventory_report.html) · [Xem đề xuất nhập hàng](reports/recommendations.csv) · [Học SQL từng bước](docs/huong-dan-sql.md)
+[Mở notebook Jupyter](notebooks/retail_inventory_postgres.ipynb) · [Đọc báo cáo HTML](reports/inventory_report.html) · [Xem đề xuất nhập hàng](reports/recommendations.csv) · [Học SQL từng bước](docs/huong-dan-sql.md)
 
 ## Kết quả kiểm chứng
 
@@ -23,6 +23,17 @@ python open_report.py --terminal
 ~~~
 
 Lệnh đầu mở báo cáo HTML trong trình duyệt mặc định. Lệnh thứ hai in bảng MAE và bias trong terminal. Bạn cũng có thể truyền đường dẫn đến open_report.py khi đang đứng ở thư mục khác.
+
+## Mở notebook từ PowerShell
+
+Chạy từ thư mục dự án. Notebook đọc các CSV đã xuất và có sẵn kết quả để xem ngay trên GitHub. Để chạy lại từng ô, dùng môi trường Python đã cài các thư viện của dự án rồi thêm Jupyter Notebook.
+
+~~~powershell
+.\.venv\Scripts\python.exe -m pip install notebook==7.6.5
+.\.venv\Scripts\python.exe -m notebook notebooks/retail_inventory_postgres.ipynb
+~~~
+
+Các phần đầu chạy với CSV. Bật run_postgres trong ô cuối khi muốn truy vấn dữ liệu trực tiếp từ PostgreSQL.
 
 ## Chạy lại trên Windows
 
