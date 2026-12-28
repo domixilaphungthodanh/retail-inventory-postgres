@@ -13,6 +13,17 @@ Dự báo tổng doanh số 14 ngày, sau đó dùng SQL để tính số lượ
 
 M5 cung cấp doanh số quan sát. Tồn kho, đơn nhập và lượng thiếu hàng là số mô phỏng theo quy tắc xem xét tồn mỗi 7 ngày và giao sau 7 ngày. [Nguồn dữ liệu M5](https://zenodo.org/records/12636070)
 
+## Mở báo cáo từ terminal
+
+Chạy từ thư mục dự án. Hai lệnh đọc kết quả đã xuất, nên không cần khởi động Docker.
+
+~~~powershell
+python open_report.py
+python open_report.py --terminal
+~~~
+
+Lệnh đầu mở báo cáo HTML trong trình duyệt mặc định. Lệnh thứ hai in bảng MAE và bias trong terminal. Bạn cũng có thể truyền đường dẫn đến open_report.py khi đang đứng ở thư mục khác.
+
 ## Chạy lại trên Windows
 
 Cần Docker Desktop đang chạy và Python 3.12. Đặt thư mục này cạnh [retail-inventory-forecasting](https://github.com/domixilaphungthodanh/retail-inventory-forecasting) để dùng lại công thức, tham số và bảng đối chiếu.
