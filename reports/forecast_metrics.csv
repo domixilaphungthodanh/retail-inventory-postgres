@@ -1,0 +1,4 @@
+model,scored_forecasts,mae_14d,bias_14d
+Croston,500,15.226911,5.543198
+Moving average,500,15.591000,0.365000
+Seasonal naive,500,16.074000,0.218000
